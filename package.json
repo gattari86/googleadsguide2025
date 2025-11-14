@@ -1,0 +1,28 @@
+{
+  "name": "google-ads-guide-2025",
+  "version": "1.0.0",
+  "description": "Complete Google Ads Search Campaigns 2025 Guide - Master Platform Updates and Optimization Strategies",
+  "private": true,
+  "homepage": "https://googleadsguide2025.vercel.app",
+  "author": "Ricardo Gattas",
+  "license": "MIT",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Static site deployment ready'",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "google-ads",
+    "search-campaigns",
+    "ppc",
+    "digital-marketing",
+    "seo",
+    "advertising",
+    "2025",
+    "smart-bidding",
+    "conversion-tracking"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
